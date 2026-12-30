@@ -2,7 +2,7 @@
 
 Étudiant en Master 1 de Mathématiques Appliquées, parcours AMS (Analyse, Modélisation, Simulation), à l'Université Paris-Saclay.
 
-**Je recherche un stage de 3 mois à partir de mi-mai 2027** en calcul scientifique, modélisation physique ou mathématiques appliquées, en Île-de-France ou à Bordeaux.
+**Je recherche un stage de 3 mois à partir de mi-avril 2027** en calcul scientifique, modélisation physique ou mathématiques appliquées, en Île-de-France ou à Bordeaux.
 
 ## Projet
 
